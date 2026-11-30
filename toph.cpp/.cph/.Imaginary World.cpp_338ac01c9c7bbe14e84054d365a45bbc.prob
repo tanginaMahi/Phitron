@@ -1,0 +1,1 @@
+{"name":"Local: Imaginary World","url":"c:\\Users\\User\\Phitron\\toph.cpp\\Imaginary World.cpp","tests":[{"id":1785774358327,"input":"79 101","output":"Yes"},{"id":1785774381163,"input":"23 31","output":"No"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Phitron\\toph.cpp\\Imaginary World.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: week1A","url":"c:\\Users\\User\\Phitron\\toph.cpp\\solven\\week1A.cpp","tests":[{"id":1787584240487,"input":"2 4\n","output":"3\n"},{"id":1787584268688,"input":"10 100\n","output":"91\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Phitron\\toph.cpp\\solven\\week1A.cpp","group":"local","local":true}

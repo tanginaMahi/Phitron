@@ -1,0 +1,1 @@
+{"name":"Local: icansort","url":"c:\\Users\\User\\Phitron\\toph.cpp\\icansort.cpp","tests":[{"id":1785769862232,"input":"2\n2 3\n1 6\n2 3 7\n3 3\n6 3 1\n9 7 2","output":"7 6 3 2 1\n9 7 6 3 2 1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Phitron\\toph.cpp\\icansort.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: alex","url":"c:\\Users\\User\\Phitron\\toph.cpp\\solven\\alex.cpp","tests":[{"id":1786629280491,"input":"1","output":"1"},{"id":1786629299722,"input":"2","output":"5"},{"id":1786629308850,"input":"3","output":"13"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\User\\Phitron\\toph.cpp\\solven\\alex.cpp","group":"local","local":true}
